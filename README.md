@@ -1,5 +1,5 @@
 # 👨🏻‍💻 Hi, I am Eduardo:
-🎓 Computer Science and Cybersecurity student <br> Passionate about Security and Machine Learning <br>📍 Located at 🇳🇴 <br> Fun fact: I'm a musician too — I can crash a server and play a Bach suite at the same time 
+🎓 Computer Engineer <br> Passionate about Cybersecurity and Machine Learning <br>📍 Located at ES <br> Fun fact: I'm a musician too — I can crash a server and play a Bach suite at the same time 
 
 
 # Tech Stack:
